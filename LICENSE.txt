@@ -1,0 +1,142 @@
+﻿OFFLINE MEETING AI — THỎA THUẬN CẤP PHÉP CHO NGƯỜI DÙNG (EULA)
+Phiên bản 1.0 — ngày 09 tháng 12 năm 2026
+Copyright (c) 2026 VanNamDigital. Bảo lưu các quyền không được cấp rõ ràng.
+
+1. Phạm vi và chấp thuận
+Thỏa thuận này áp dụng cho phần mềm và tài liệu Offline Meeting AI thuộc
+quyền cấp phép của VanNamDigital ("Phần mềm"). Khi chấp nhận trong trình
+cài đặt hoặc tiếp tục sử dụng Phần mềm sau khi đọc thỏa thuận này, bạn đồng
+ý với các điều khoản dưới đây. Nếu không đồng ý, không cài đặt hoặc sử dụng.
+
+2. Quyền sử dụng miễn phí cho cá nhân
+Bạn được cấp quyền không độc quyền, miễn phí để cài đặt và sử dụng Phần mềm
+trên các thiết bị của mình, chỉ cho mục đích cá nhân, phi thương mại. Các
+mục đích được phép gồm tự học, học ngoại ngữ, giải trí, sở thích và nghiên
+cứu cá nhân không nhằm phục vụ hoạt động kinh doanh hoặc kiếm thu nhập.
+Không có giới hạn thời gian sử dụng theo giấy phép này cho bản được cấp.
+
+3. Sử dụng thương mại cần sự cho phép riêng
+Nếu chưa có sự chấp thuận trước bằng văn bản của VanNamDigital, bạn không
+được sử dụng Phần mềm để phục vụ công việc hoặc hoạt động kinh doanh của
+doanh nghiệp, hộ kinh doanh hay cá nhân có thu nhập; dịch hoặc ghi chú cuộc
+họp với khách hàng; cung cấp dịch vụ có thu phí; bán, cho thuê, cấp phép
+lại; hoặc tích hợp/đóng gói Phần mềm vào sản phẩm, dịch vụ, gói cài đặt có
+thu phí, có quảng cáo tạo doanh thu hay có mục đích thương mại khác.
+Việc không thu tiền trực tiếp từ bản sao Phần mềm không tự làm cho một
+hoạt động kinh doanh trở thành phi thương mại. Người làm việc tại doanh
+nghiệp vẫn được sử dụng riêng cho cá nhân theo mục 2, ngoài công việc đó.
+
+4. Sao lưu và chia sẻ
+Bạn được sao lưu và chia sẻ miễn phí bộ cài chính thức, nguyên vẹn cho cá
+nhân khác để sử dụng theo thỏa thuận này, với điều kiện giữ toàn bộ thông
+báo bản quyền, giấy phép và thông báo bên thứ ba. Không được thu phí truy
+cập/tải xuống, bán kèm, thay tên tác giả hoặc sửa/đóng gói lại bản phân phối
+thuộc quyền của VanNamDigital nếu chưa được cho phép bằng văn bản. Khuyến
+khích chia sẻ đường dẫn tải chính thức thay vì đăng lại bộ cài.
+
+5. Quyền sở hữu và mã nguồn
+Phần mềm được cấp quyền sử dụng, không chuyển nhượng quyền sở hữu. Giấy
+phép này không cấp quyền nhận mã nguồn riêng của ứng dụng hoặc cấp phép
+lại phần thuộc quyền của VanNamDigital. Quyền đối với thương hiệu và biểu
+trưng không được chuyển giao. Không được nhận mình là tác giả gốc.
+
+6. Thành phần bên thứ ba và quyền theo luật
+Thư viện, runtime, model AI và các thành phần có giấy phép riêng (kể cả
+thành phần do VanNamDigital đã cấp phép riêng) tiếp tục theo đúng giấy
+phép đó. Xem THIRD_PARTY_NOTICES.md, THIRD_PARTY_SOURCES.md, các tệp trong
+licenses/ và mục Giới thiệu trong ứng dụng. Các hạn chế ở thỏa thuận này
+không hạn chế quyền được cấp theo những giấy phép riêng đó. Nếu có xung
+đột đối với một thành phần, giấy phép riêng của thành phần đó được ưu tiên.
+Thỏa thuận không hạn chế các quyền bắt buộc hoặc ngoại lệ theo luật áp dụng.
+
+7. Dữ liệu và kết quả
+VanNamDigital không nhận quyền sở hữu đối với bản ghi, bản chép lời, bản
+dịch hay ghi chú của bạn thông qua thỏa thuận này. Bạn tự chịu trách nhiệm
+về quyền thu âm, sử dụng dữ liệu và kiểm tra độ chính xác của kết quả AI.
+Điều khoản này không cấp quyền đối với nội dung của bên thứ ba và không
+mở rộng phạm vi sử dụng Phần mềm đã quy định tại mục 2 và 3.
+
+8. Không bảo đảm
+Trong phạm vi pháp luật cho phép, Phần mềm được cung cấp theo hiện trạng,
+không có bảo đảm về độ chính xác, phù hợp cho mục đích cụ thể, hoạt động
+liên tục hoặc không có lỗi. VanNamDigital không chịu trách nhiệm cho thiệt
+hại gián tiếp, mất dữ liệu hoặc lợi nhuận phát sinh từ việc sử dụng Phần
+mềm, trong phạm vi pháp luật cho phép. Không điều khoản nào loại trừ trách
+nhiệm mà pháp luật không cho phép loại trừ.
+
+9. Vi phạm và phiên bản
+Nếu vi phạm thỏa thuận, bạn phải ngừng sử dụng phần thuộc phạm vi thỏa
+thuận và xóa các bản sao đó, trừ khi có sự cho phép khác bằng văn bản.
+Điều này không chấm dứt quyền độc lập theo giấy phép của bên thứ ba.
+Một bản cập nhật có thể có điều khoản mới được thông báo trước khi cài;
+điều khoản mới không tự thay đổi giấy phép của phiên bản bạn đã nhận.
+
+10. Liên hệ và ngôn ngữ
+Yêu cầu cấp phép thương mại hoặc quyền khác qua tài khoản GitHub
+https://github.com/VanNamdigital tại repo phát hành chính thức
+https://github.com/VanNamdigital/OfflineMeetingAI/issues .
+Bản tiếng Việt ở trên là bản điều khoản có hiệu lực; phần tiếng Anh bên
+dưới là bản dịch tham khảo. Giấy phép này áp dụng từ bản phát hành 2.1.2;
+không thu hồi các quyền đã được cấp hợp lệ trước đó bằng giấy phép khác.
+
+-----------------------------------------------------------------------
+ENGLISH TRANSLATION — PERSONAL, NONCOMMERCIAL END USER LICENSE
+Version 1.0 — December 9, 2026
+Copyright (c) 2026 VanNamDigital. All rights not expressly granted reserved.
+
+This agreement covers the parts of Offline Meeting AI and its documentation
+that VanNamDigital has the right to license. By accepting it during setup,
+or continuing to use the software after reading it, you agree to its terms.
+If you disagree, do not install or use the software.
+
+You receive a free, nonexclusive license to install and use this version
+on your own devices solely for personal, noncommercial purposes, including
+personal study, language learning, entertainment, hobbies and personal
+research without an anticipated business or income-generating application.
+This license imposes no time limit on that permitted use of this version.
+
+Prior written permission from VanNamDigital is required for business or
+paid work, including work for an employer, client meetings, paid services,
+resale, rental, sublicensing, paid bundles, revenue-generating advertising,
+or integration into any commercial product or service. Business use remains
+commercial even if no fee is charged directly for the software. An employee
+may still use it privately outside that work under the personal-use grant.
+
+You may back up and share the complete, unmodified official installer for
+free for other individuals to use under this agreement. Keep all copyright,
+license and third-party notices. Do not charge for access/downloads, bundle
+it for sale, misattribute authorship, or modify/repackage the distribution
+covered by this agreement without prior written permission. Sharing the
+official download link is encouraged.
+
+The software is licensed, not sold. No right to receive the application's
+private source code, relicense VanNamDigital's covered parts, or use its
+trademarks is granted. Do not claim to be the original author.
+
+Third-party libraries, runtimes, models and separately licensed components
+(including any components separately licensed by VanNamDigital) retain
+their own licenses. See THIRD_PARTY_NOTICES.md, THIRD_PARTY_SOURCES.md,
+licenses/ and About in the application. These restrictions do not restrict
+rights under those licenses, which prevail for the relevant component.
+Mandatory statutory rights and exceptions remain unaffected.
+
+This agreement does not transfer ownership of your recordings, transcripts,
+translations or notes to VanNamDigital. You are responsible for recording
+permissions, data use and checking AI output. It grants no rights to other
+people's content and does not expand the permitted uses of the software.
+
+To the extent permitted by law, the software is provided AS IS without
+warranties of accuracy, fitness, uninterrupted operation or absence of
+errors. VanNamDigital is not liable for indirect damage, data loss or lost
+profits arising from its use, to the extent permitted by law. Liability
+that cannot lawfully be excluded remains unaffected.
+
+If you breach this agreement, stop using and delete the covered copies
+unless otherwise authorized in writing. Independent third-party license
+rights survive. Future updates may present new terms before installation;
+they do not automatically change the terms of a version already received.
+
+Contact: https://github.com/VanNamdigital/OfflineMeetingAI/issues .
+The Vietnamese text above is authoritative; this English translation is
+for convenience. This agreement applies starting with release 2.1.2 and
+does not revoke rights validly granted earlier under another license.
